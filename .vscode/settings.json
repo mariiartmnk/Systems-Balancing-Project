@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Systems Balancing Project.slnx",
+    "dotnet.defaultSolution": "Systems-Balancing-Project.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }

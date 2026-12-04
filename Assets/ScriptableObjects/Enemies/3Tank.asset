@@ -10,11 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 9ee5c67b0827d3842bc447ac3b82966f, type: 3}
-  m_Name: Enemy3
+  m_Name: 3Tank
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
-  displayName: Enemy3
+  displayName: Tank
   prefab: {fileID: 4713701041789463997, guid: 207f32f110265ac4e9f483367b2eedbf, type: 3}
-  maxHealth: 400
-  moveSpeed: 1
-  reward: 10
-  livesDamage: 1
+  maxHealth: 300
+  moveSpeed: 0.85
+  reward: 25
+  livesDamage: 2

@@ -15,41 +15,77 @@ MonoBehaviour:
   displayName: Slow Tower
   prefab: {fileID: 9215399825038353361, guid: 6ba284bec90484e47a36039b5a2e8b44, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
-  cost: 100
-  sellValue: 75
-  range: 5
-  fireRate: 5
+  cost: 85
+  sellValue: 60
+  range: 4.5
+  fireRate: 1.2
   damage: 0
-  projectileSpeed: 5
+  projectileSpeed: 8
   targetMode: 0
   effectType: 1
-  slowMultiplier: 0.1
-  slowDuration: 2
-  poisonDamagePerTick: 2
-  poisonDuration: 4
-  poisonTickRate: 1
-  splashRadius: 1.5
-  splashDamage: 10
+  slowMultiplier: 0.65
+  slowDuration: 0.65
+  poisonDamagePerTick: 0
+  poisonDuration: 0
+  poisonTickRate: 0
+  splashRadius: 0
+  splashDamage: 0
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
-  stunDuration: 1
-  burnDamagePerTick: 5
-  burnDuration: 2
-  burnTickRate: 0.5
-  resourceGain: 5
-  resourceInterval: 5
+  stunDuration: 0
+  burnDamagePerTick: 0
+  burnDuration: 0
+  burnTickRate: 0
+  resourceGain: 0
+  resourceInterval: 0
   upgradeLevels:
-  - levelName: Level 2
-    upgradeCost: 100
+  - levelName: Level 1
+    upgradeCost: 65
     damageBonus: 0
-    rangeBonus: 1
-    fireRateBonus: 1
+    rangeBonus: 0.25
+    fireRateBonus: 0
     splashDamageBonus: 0
     splashRadiusBonus: 0
-    slowMultiplierBonus: 0.1
-    slowDurationBonus: 1
+    slowMultiplierBonus: -0.05
+    slowDurationBonus: 0.1
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 0
+    burnDurationBonus: 0
+    burnTickRateMultiplier: 0
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 2
+    upgradeCost: 95
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: -0.05
+    slowDurationBonus: 0.1
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 0
+    burnDurationBonus: 0
+    burnTickRateMultiplier: 0
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 3
+    upgradeCost: 130
+    damageBonus: 0
+    rangeBonus: 0.25
+    fireRateBonus: 0
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: -0.05
+    slowDurationBonus: 0.1
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0

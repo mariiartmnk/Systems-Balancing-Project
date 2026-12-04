@@ -16,32 +16,68 @@ MonoBehaviour:
   prefab: {fileID: 9215399825038353361, guid: acd9e56f72583bf46b60868e217283ef, type: 3}
   projectilePrefab: {fileID: 2092777232227346601, guid: 9aafb6cfde87f0341b3152d4145e07ca, type: 3}
   cost: 100
-  sellValue: 75
-  range: 5
-  fireRate: 5
+  sellValue: 70
+  range: 4.5
+  fireRate: 4
   damage: 10
-  projectileSpeed: 5
+  projectileSpeed: 8
   targetMode: 0
   effectType: 0
-  slowMultiplier: 0.1
-  slowDuration: 2
-  poisonDamagePerTick: 2
-  poisonDuration: 4
-  poisonTickRate: 1
-  splashRadius: 1.5
-  splashDamage: 10
+  slowMultiplier: 0
+  slowDuration: 0
+  poisonDamagePerTick: 0
+  poisonDuration: 0
+  poisonTickRate: 0
+  splashRadius: 0
+  splashDamage: 0
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
-  stunDuration: 1
-  burnDamagePerTick: 5
-  burnDuration: 2
-  burnTickRate: 0.5
-  resourceGain: 5
-  resourceInterval: 5
+  stunDuration: 0
+  burnDamagePerTick: 0
+  burnDuration: 0
+  burnTickRate: 0
+  resourceGain: 0
+  resourceInterval: 0
   upgradeLevels:
-  - levelName: Level 2
-    upgradeCost: 100
+  - levelName: Level 1
+    upgradeCost: 80
     damageBonus: 2
-    rangeBonus: 0.3
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 0
+    burnDurationBonus: 0
+    burnTickRateMultiplier: 0
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 2
+    upgradeCost: 120
+    damageBonus: 2
+    rangeBonus: 0.25
+    fireRateBonus: 0.5
+    splashDamageBonus: 0
+    splashRadiusBonus: 0
+    slowMultiplierBonus: 0
+    slowDurationBonus: 0
+    poisonDamagePerTickBonus: 0
+    poisonDurationBonus: 0
+    poisonTickRateMultiplier: 0
+    stunDurationBonus: 0
+    burnDamagePerTickBonus: 0
+    burnDurationBonus: 0
+    burnTickRateMultiplier: 0
+    resourceGainBonus: 0
+    resourceIntervalMultiplier: 0
+  - levelName: Level 3
+    upgradeCost: 170
+    damageBonus: 3
+    rangeBonus: 0.25
     fireRateBonus: 1
     splashDamageBonus: 0
     splashRadiusBonus: 0
@@ -49,7 +85,7 @@ MonoBehaviour:
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
+    poisonTickRateMultiplier: 0
     stunDurationBonus: 0
     burnDamagePerTickBonus: 0
     burnDurationBonus: 0

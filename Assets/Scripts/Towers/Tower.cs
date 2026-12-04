@@ -382,6 +382,22 @@ public class Tower : MonoBehaviour
         return value;
     }
 
+    /// ------ Added small upgrade cost overlay for the player ------ ///
+
+    private TowerUpgradeTooltip upgradeTooltip;
+
+    void OnMouseEnter()
+    {
+        if (upgradeTooltip == null)
+            upgradeTooltip = FindAnyObjectByType<TowerUpgradeTooltip>();
+
+        upgradeTooltip?.Show(this);
+    }
+
+    void OnMouseExit() => upgradeTooltip?.Hide(this);
+
+    /// ------------------------------------------------------------- ///
+
     void OnMouseOver()
     {
         if (Mouse.current == null)
