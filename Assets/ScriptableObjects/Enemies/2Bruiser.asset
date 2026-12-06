@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   displayName: Bruiser
   prefab: {fileID: 4713701041789463997, guid: 67b76375589d1444c98a4a008cc07505, type: 3}
-  maxHealth: 140
-  moveSpeed: 1.8
-  reward: 12
+  maxHealth: 160
+  moveSpeed: 2
+  reward: 10
   livesDamage: 1

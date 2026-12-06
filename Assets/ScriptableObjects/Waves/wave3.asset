@@ -13,24 +13,24 @@ MonoBehaviour:
   m_Name: wave3
   m_EditorClassIdentifier: Assembly-CSharp::WaveData
   spawns:
+  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
+    delayAfterSpawn: 5
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
-    delayAfterSpawn: 2.3
+    delayAfterSpawn: 0.25
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
-    delayAfterSpawn: 2.3
+    delayAfterSpawn: 0.25
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
-    delayAfterSpawn: 2.3
+    delayAfterSpawn: 0.25
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
-    delayAfterSpawn: 2.3
+    delayAfterSpawn: 0.25
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
-    delayAfterSpawn: 2.3
+    delayAfterSpawn: 0.25
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
+    delayAfterSpawn: 7.5
+  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
+    delayAfterSpawn: 1
+  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
     delayAfterSpawn: 2.6
-  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
-    delayAfterSpawn: 0.8
-  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
-    delayAfterSpawn: 0.8
-  - enemy: {fileID: 11400000, guid: 36ed6c965b7de0d42b9e1f4d1f6e073a, type: 2}
-    delayAfterSpawn: 2.6
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
     delayAfterSpawn: 2.3
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
@@ -42,10 +42,10 @@ MonoBehaviour:
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
     delayAfterSpawn: 2.3
   - enemy: {fileID: 11400000, guid: a25d5de58a205c14b9707f75ce37843b, type: 2}
-    delayAfterSpawn: 2.3
+    delayAfterSpawn: 4
   - enemy: {fileID: 11400000, guid: c64a1d1bec0c7b94bad04168c2643b57, type: 2}
-    delayAfterSpawn: 0.6
+    delayAfterSpawn: 0.4
   - enemy: {fileID: 11400000, guid: c64a1d1bec0c7b94bad04168c2643b57, type: 2}
-    delayAfterSpawn: 0.6
+    delayAfterSpawn: 0.4
   - enemy: {fileID: 11400000, guid: c64a1d1bec0c7b94bad04168c2643b57, type: 2}
     delayAfterSpawn: 0

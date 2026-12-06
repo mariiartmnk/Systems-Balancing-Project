@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyData
   displayName: Veigar
   prefab: {fileID: 4713701041789463997, guid: 9af155451df59ca4fa353606a6168528, type: 3}
-  maxHealth: 4000
+  maxHealth: 5500
   moveSpeed: 0.7
   reward: 100
   livesDamage: 10
